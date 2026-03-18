@@ -1,0 +1,15 @@
+# Output dirs
+images/
+split/
+parts/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
